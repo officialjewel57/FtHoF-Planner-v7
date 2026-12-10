@@ -1509,14 +1509,14 @@ app.controller('myCtrl', ['$scope', '$mdDialog', function ($scope, $mdDialog) {
 
     GFDOutcomeText(magic, maxMagic, costMult) {
       return (
-        this.GFDOutcome(magic, maxMagic, costMult)?.name ?? 'Not enough mana'
+        this.GFDOutcome(magic, maxMagic, costMult)?.name ?? 'Not enough DI'
       );
     }
 
     GFDOutcomeIcon(backfires, magic, maxMagic, costMult) {
       const outcome = this.GFDOutcome(magic, maxMagic, costMult);
       if (!outcome) {
-        return 'img/img9.png';
+        return 'img/img7.png';
       }
       if (!backfires) {
         if ($scope.old_gfd_icons) {
