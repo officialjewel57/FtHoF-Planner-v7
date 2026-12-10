@@ -22,7 +22,7 @@
     <link rel="stylesheet" type="text/css" href="index.css" />
 
 
-    <title>Diminish Ineptitude Planner v. -1</title>
+    <title>Diminish Ineptitude Planner v1</title>
 </head>
 
 <body>
@@ -31,14 +31,14 @@
         <md-toolbar>
             <div class="md-toolbar-tools">
                 <h1>
-                    <span>Cookie Clicker Diminish Ineptitude Planner v. -1</span>
+                    <span>Cookie Clicker Diminish Ineptitude Planner v1</span>
                 </h1>
             </div>
         </md-toolbar>
         <div class="content">
             <div layout="row">
                 <md-input-container flex>
-                    <label>Save Code{{ seedHasLoaded?'':'/Seed' }}</label>
+                    <label>Diminish Ineptitude{{ seedHasLoaded?'':'/Seed' }}</label>
                     <input onClick="this.select();" ng-model="save_string" style="color: grey;">
                 </md-input-container>
                 <md-button class="md-raised md-primary" ng-click="load_game()">Import Save{{ seedHasLoaded?'':' or Seed' }}</md-button>
