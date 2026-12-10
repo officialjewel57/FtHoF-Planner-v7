@@ -1520,20 +1520,20 @@ app.controller('myCtrl', ['$scope', '$mdDialog', function ($scope, $mdDialog) {
       }
       if (!backfires) {
         if ($scope.old_gfd_icons) {
-          return 'img/GoldCookie.png';
+          return 'img/img7.png';
         }
         if (outcome === $scope.spells['hand of fate']) {
-          return 'img/img8.png';
+          return 'img/img7.png';
         }
-        return 'img/img10.png';
+        return 'img/img7.png';
       } else {
         if ($scope.old_gfd_icons) {
-          return 'img/WrathCookie.png';
+          return 'img/img7.png';
         }
         if (outcome === $scope.spells['hand of fate']) {
-          return 'img/img9.png';
+          return 'img/img7.png';
         }
-        return 'img/img11.png';
+        return 'img/img7.png';
       }
     }
 
@@ -1701,9 +1701,9 @@ app.controller('myCtrl', ['$scope', '$mdDialog', function ($scope, $mdDialog) {
     }
     getIcon(backfiring) {
       if (!backfiring) {
-        return this.icon ?? 'img/GoldCookie.png';
+        return this.icon ?? 'img/img7.png';
       } else {
-        return this.icon ?? 'img/WrathCookie.png';
+        return this.icon ?? 'img/img7.png';
       }
     }
     is(thing) {
@@ -1765,7 +1765,7 @@ app.controller('myCtrl', ['$scope', '$mdDialog', function ($scope, $mdDialog) {
       const Effect = class extends EffectEntry {
         static _name = fromConfigs.name;
         static _description = fromConfigs.description ?? '???';
-        static _customIcon = fromConfigs.icon ?? 'img/GoldCookie.png';
+        static _customIcon = fromConfigs.icon ?? 'img/img7.png';
         static _shorthand =
           fromConfigs.shorthand ?? fromConfigs.name.toUpperCase();
         static _aliases = new Set(
