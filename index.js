@@ -271,7 +271,7 @@ app.controller('myCtrl', ['$scope', '$mdDialog', function ($scope, $mdDialog) {
    * cookies array has been mutated.
    *
    * For each row we need two pieces of information:
-   *   1. Whether the row itself is a Building Special / Elder Frenzy element
+   *   1. Whether the row itself is a Building Special / Elder  element
    *      (either because the row's own FtHoF outcomes are BS/EF, or because
    *      the row's GFD outcome — if any — yields a BS/EF on the NEXT row).
    *   2. Whether the row can be "skipped" for combo planning (i.e. GFD on this
@@ -309,7 +309,7 @@ app.controller('myCtrl', ['$scope', '$mdDialog', function ($scope, $mdDialog) {
       const gfdPicksFtHoF = gfdOutcome === fthofSpell;
       const nextRow = i + 1 < $scope.cookies.length ? $scope.cookies[i + 1] : null;
       const gfdYieldsBs = gfdPicksFtHoF && rowHasBuff(nextRow, 'Building Special');
-      const gfdYieldsEf = gfdPicksFtHoF && rowHasBuff(nextRow, 'Elder Frenzy');
+      const gfdYieldsEf = gfdPicksFtHoF && rowHasBuff(nextRow, 'Elder ');
 
       if (rowIsBs || gfdYieldsBs || ($scope.include_ef_in_sequence && gfdYieldsEf)) {
         bsIndices.push(i);
@@ -515,8 +515,8 @@ app.controller('myCtrl', ['$scope', '$mdDialog', function ($scope, $mdDialog) {
   // 		if (randomSeeds[i] + $scope.backfireChance < 1) {
   // 			arr.push(c[0]);
   // 			arr.push(c[1]);
-  // 			if (c[2].type == "Elder Frenzy") { arr[0].type += " (EF)"; arr[0].noteworthy = true; }
-  // 			if (c[3].type == "Elder Frenzy") { arr[1].type += " (EF)"; arr[1].noteworthy = true; }
+  // 			if (c[2].type == "Elder ") { arr[0].type += " (EF)"; arr[0].noteworthy = true; }
+  // 			if (c[3].type == "Elder ") { arr[1].type += " (EF)"; arr[1].noteworthy = true; }
   // 			if (c[2].type == "Free Sugar Lump") { arr[0].type += " (Lump)"; }
   // 			if (c[3].type == "Free Sugar Lump") { arr[1].type += " (Lump)"; }
   // 		}
@@ -931,7 +931,7 @@ app.controller('myCtrl', ['$scope', '$mdDialog', function ($scope, $mdDialog) {
     return cookies.some((cookie) => {
       return (
         cookie.name == 'Building Special' ||
-        (include_ef && cookie.name == 'Elder Frenzy')
+        (include_ef && cookie.name == 'Elder ')
       );
     });
   }
@@ -939,7 +939,7 @@ app.controller('myCtrl', ['$scope', '$mdDialog', function ($scope, $mdDialog) {
   /**
    * Returns true when any of the four outcomes of a CastRow (noChange/change
    * × success/backfire) has the specified cookie `type` (e.g. 'Building Special'
-   * or 'Elder Frenzy'). Used to inspect the *next* row's FtHoF outcomes when
+   * or 'Elder '). Used to inspect the *next* row's FtHoF outcomes when
    * the current row's GFD selects Force the Hand of Fate.
    */
   function rowHasBuff(row, type) {
@@ -1790,46 +1790,46 @@ app.controller('myCtrl', ['$scope', '$mdDialog', function ($scope, $mdDialog) {
     }
   }
   allEffects['Frenzy'] = EffectEntryFactory.create({
-    name: 'Frenzy',
-    description: 'Gives x7 cookie production for 77 seconds base.',
-    icon: 'img/img5.png',
+    name: 'Diminish Ineptitude',
+    description: 'Spells backfire 10 times less for the next 5 minutes.',
+    icon: 'img/img7.png',
     shorthand: 'F',
     aliases: ['f']
   });
   allEffects['Lucky'] = EffectEntryFactory.create({
-    name: 'Lucky',
+    name: 'Diminish Ineptitude',
     description:
-      'Gain 13 cookies, plus the lesser of 15% of bank or 15 minutes of production.',
-    icon: 'img/img5.png',
+      'Spells backfire 10 times less for the next 5 minutes.',
+    icon: 'img/img7.png',
     shorthand: 'L',
     aliases: ['l']
   });
   allEffects['Click Frenzy'] = EffectEntryFactory.create({
-    name: 'Click Frenzy',
-    description: 'Gives x777 cookies per click for 13 seconds base.',
-    icon: 'img/img3.png',
+    name: 'Diminish Ineptitude',
+    description: 'Spells backfire 10 times less for the next 5 minutes.',
+    icon: 'img/img7.png',
     shorthand: 'CF',
     aliases: ['cf']
   });
   allEffects['Blab'] = EffectEntryFactory.create({
-    name: 'Blab',
-    description: 'Does nothing but contains a funny message.',
-    icon: 'img/img5.png',
+    name: 'Diminish Ineptitude',
+    description: 'Spells backfire 10 times less for the next 5 minutes.',
+    icon: 'img/img7.png',
     shorthand: 'BLAB',
     aliases: ['b']
   });
   allEffects['Cookie Storm'] = EffectEntryFactory.create({
-    name: 'Cookie Storm',
+    name: 'Diminish Ineptitude',
     description:
-      'Golden cookies fill the screen, each granting you 1 to 7 minutes worth of cookies.',
-    icon: 'img/img6.png',
+      'Spells backfire 10 times less for the next 5 minutes.',
+    icon: 'img/img7.png',
     shorthand: 'CS',
     aliases: ['cs', 'storm']
   });
   allEffects['Cookie Storm Drop'] = EffectEntryFactory.create({
-    name: 'Cookie Storm Drop',
-    description: 'Grants 1 to 7 minutes worth of production.',
-    icon: 'img/img5.png',
+    name: 'Diminish Ineptitude',
+    description: 'Spells backfire 10 times less for the next 5 minutes.',
+    icon: 'img/img7.png',
     shorthand: 'CSD',
     aliases: ['csd', 'storm drop', 'drop', 'cs drop'],
     requiredArgsCount: 1,
@@ -1838,9 +1838,9 @@ app.controller('myCtrl', ['$scope', '$mdDialog', function ($scope, $mdDialog) {
     }
   });
   allEffects['Building Special'] = EffectEntryFactory.create({
-    name: 'Building Special',
-    description: 'Get a variable bonus to cookie production for 30 seconds base.',
-    icon: 'img/img4.png',
+    name: 'Diminish Ineptitude',
+    description: 'Spells backfire 10 times less for the next 5 minutes.',
+    icon: 'img/img7.png',
     shorthand: 'BS',
     aliases: ['bs'],
     settings: {
@@ -1848,9 +1848,9 @@ app.controller('myCtrl', ['$scope', '$mdDialog', function ($scope, $mdDialog) {
     }
   });
   allEffects['Free Sugar Lump'] = EffectEntryFactory.create({
-    name: 'Free Sugar Lump',
-    description: 'Gives you a free sugar lump.',
-    icon: 'img/img5.png',
+    name: 'Diminish Ineptitude',
+    description: 'Spells backfire 10 times less for the next 5 minutes.',
+    icon: 'img/img7.png',
     shorthand: 'LUMP',
     aliases: ['sweet', 'sweet!', 'lump', 'sugar lump'],
     settings: {
@@ -1858,32 +1858,32 @@ app.controller('myCtrl', ['$scope', '$mdDialog', function ($scope, $mdDialog) {
     }
   });
   allEffects['Clot'] = EffectEntryFactory.create({
-    name: 'Clot',
-    description: 'Reduce production by 50% for 66 seconds base.',
-    icon: 'img/img6.png',
+    name: 'Diminish Ineptitude',
+    description: 'Spells backfire 5 times more for the next 10 minutes.',
+    icon: 'img/img7.png',
     shorthand: 'CLOT',
     aliases: []
   });
   allEffects['Ruin'] = EffectEntryFactory.create({
-    name: 'Ruin',
+    name: 'Diminish Ineptitude',
     description:
-      'Lose 13 cookies plus the lesser of 5% of bank or 15 minutes of production.',
-    icon: 'img/img5.png',
+      'Spells backfire 5 times more for the next 10 minutes.',
+    icon: 'img/img7.png',
     shorthand: 'RUIN',
     aliases: []
   });
   allEffects['Cursed Finger'] = EffectEntryFactory.create({
-    name: 'Cursed Finger',
+    name: 'Diminish Ineptitude',
     description:
-      'Cookie production halted for 10 seconds base, but each click is worth seconds of production equal to its max duration.',
-    icon: 'img/img6.png',
+      'Spells backfire 5 times more for the next 10 minutes.',
+    icon: 'img/img7.png',
     shorthand: 'CUF',
     aliases: ['cuf']
   });
   allEffects['Elder Frenzy'] = EffectEntryFactory.create({
-    name: 'Elder Frenzy',
-    description: 'Gives x666 cookie production for 6 seconds base.',
-    icon: 'img/img2.png',
+    name: 'Diminish Ineptitude',
+    description: 'Spells backfire 5 times more for the next 10 minutes.',
+    icon: 'img/img7.png',
     shorthand: 'EF',
     aliases: ['ef', 'elder', 'blood frenzy'],
     settings: {
