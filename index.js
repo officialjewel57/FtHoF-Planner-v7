@@ -1580,18 +1580,6 @@ app.controller('myCtrl', ['$scope', '$mdDialog', function ($scope, $mdDialog) {
 
     onHover(relevantRow) {
       // Show possible outcomes, if it is a FtHoF
-      if (this.GFDOutcome() === $scope.spells['hand of fate']) {
-        // Show possible outcomes
-        /**
-         * @type {CastRow}
-         */
-        const castRow = relevantRow;
-        return (
-          castRow.stringifyNoChange(Math.max($scope.backfireChance, 0.5)) +
-          '; ' +
-          castRow.stringifyChange(Math.max($scope.backfireChance, 0.5))
-        );
-      }
       return this.GFDOutcomeText();
     }
 
