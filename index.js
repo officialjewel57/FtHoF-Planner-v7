@@ -1967,9 +1967,9 @@ app.controller('myCtrl', ['$scope', '$mdDialog', function ($scope, $mdDialog) {
 
   $scope.spells = {
     'conjure baked goods': {
-      name: 'Conjure Baked Goods',
-      desc: 'Summon half an hour worth of your CpS, capped at 15% of your cookies owned.',
-      failDesc: 'Trigger a 15-minute clot and lose 15 minutes of CpS.',
+      name: 'Diminish Ineptitude',
+      desc: 'Spells backfire 10 times less for the next 5 minutes.',
+      failDesc: 'Spells backfire 5 times more for the next 10 minutes.',
       aliases: ['cbg'],
       icon: [21, 11],
       costMin: 2,
@@ -2018,9 +2018,9 @@ app.controller('myCtrl', ['$scope', '$mdDialog', function ($scope, $mdDialog) {
       }
     },
     'hand of fate': {
-      name: 'Force the Hand of Fate',
-      desc: 'Summon a random golden cookie. Each existing golden cookie makes this spell +15% more likely to backfire.',
-      failDesc: 'Summon an unlucky wrath cookie.',
+      name: 'Diminish Ineptitude',
+      desc: 'Spells backfire 10 times less for the next 5 minutes.',
+      failDesc: 'Spells backfire 5 times more for the next 10 minutes.',
       aliases: ['fthof'],
       icon: [22, 11],
       costMin: 10,
@@ -2066,10 +2066,9 @@ app.controller('myCtrl', ['$scope', '$mdDialog', function ($scope, $mdDialog) {
       }
     },
     'stretch time': {
-      name: 'Stretch Time',
-      desc: 'All active buffs gain 10% more time (up to 5 more minutes).',
-      failDesc:
-        'All active buffs are shortened by 20% (up to 10 minutes shorter).',
+      name: 'Diminish Ineptitude',
+      desc: 'Spells backfire 10 times less for the next 5 minutes.',
+      failDesc: 'Spells backfire 5 times more for the next 10 minutes.',
       aliases: ['st'],
       icon: [23, 11],
       costMin: 8,
@@ -2122,9 +2121,9 @@ app.controller('myCtrl', ['$scope', '$mdDialog', function ($scope, $mdDialog) {
       }
     },
     'spontaneous edifice': {
-      name: 'Spontaneous Edifice',
-      desc: 'The spell picks a random building you could afford if you had twice your current cookies, and gives it to you for free. The building selected must be under 400, and cannot be your most-built one (unless it is your only one).',
-      failDesc: 'Lose a random building.',
+      name: 'Diminish Ineptitude',
+      desc: 'Spells backfire 10 times less for the next 5 minutes.',
+      failDesc: 'Spells backfire 5 times more for the next 10 minutes.',
       aliases: ['se'],
       icon: [24, 11],
       costMin: 20,
@@ -2188,10 +2187,9 @@ app.controller('myCtrl', ['$scope', '$mdDialog', function ($scope, $mdDialog) {
       }
     },
     "haggler's charm": {
-      name: "Haggler's Charm",
-      desc: 'Upgrades are 2% cheaper for 1 minute.',
-      failDesc:
-        "Upgrades are 2% more expensive for an hour.",
+      name: 'Diminish Ineptitude',
+      desc: 'Spells backfire 10 times less for the next 5 minutes.',
+      failDesc: 'Spells backfire 5 times more for the next 10 minutes.',
       aliases: ['hc', 'hagglers', "haggler's"],
       icon: [25, 11],
       costMin: 10,
@@ -2216,9 +2214,9 @@ app.controller('myCtrl', ['$scope', '$mdDialog', function ($scope, $mdDialog) {
       }
     },
     'summon crafty pixies': {
-      name: 'Summon Crafty Pixies',
-      desc: 'Buildings are 2% cheaper for 1 minute.',
-      failDesc: 'Buildings are 2% more expensive for an hour.',
+      name: 'Diminish Ineptitude',
+      desc: 'Spells backfire 10 times less for the next 5 minutes.',
+      failDesc: 'Spells backfire 5 times more for the next 10 minutes.',
       aliases: ['scp', 'crafty pixies', 'pixies'],
       icon: [26, 11],
       costMin: 10,
@@ -2243,8 +2241,8 @@ app.controller('myCtrl', ['$scope', '$mdDialog', function ($scope, $mdDialog) {
       }
     },
     "gambler's fever dream": {
-      name: "Gambler's Fever Dream",
-      desc: 'Cast a random spell at half the magic cost, with twice the chance of backfiring.',
+      name: 'Diminish Ineptitude',
+      desc: 'Spells backfire 10 times less for the next 5 minutes.',
       aliases: ['gfd'],
       icon: [27, 11],
       costMin: 3,
@@ -2304,9 +2302,9 @@ app.controller('myCtrl', ['$scope', '$mdDialog', function ($scope, $mdDialog) {
       }
     },
     'resurrect abomination': {
-      name: 'Resurrect Abomination',
-      desc: 'Instantly summon a wrinkler if conditions are fulfilled.',
-      failDesc: 'Pop one of your wrinklers.',
+      name: 'Diminish Ineptitude',
+      desc: 'Spells backfire 10 times less for the next 5 minutes.',
+      failDesc: 'Spells backfire 5 times more for the next 10 minutes.',
       aliases: ['ra'],
       icon: [28, 11],
       costMin: 20,
