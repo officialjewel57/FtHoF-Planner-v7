@@ -41,7 +41,7 @@
                     <label>Diminish Ineptitude{{ seedHasLoaded?'':'/Seed' }}</label>
                     <input onClick="this.select();" ng-model="save_string" style="color: grey;">
                 </md-input-container>
-                <md-button class="md-raised md-primary" ng-click="load_game()">Import Save{{ seedHasLoaded?'':' or Seed' }}</md-button>
+                <md-button class="md-raised md-primary" ng-click="load_game()">Import Diminish Ineptitude{{ seedHasLoaded?'':' or Diminish Ineptitude Backfire' }}</md-button>
             </div>
             <div layout="row" ng-show="advancedFeatures">
                 <md-input-container flex>
@@ -53,20 +53,20 @@
                     <label>Spells cast total</label>
                     <input onClick="this.select();" type="number" ng-change="updateSeedAndCastsNotify = true;" ng-model="spellsCastTotal" style="color: grey;">
                 </md-input-container>
-                <md-button class="md-raised md-primary{{ updateSeedAndCastsNotify?' md-warn':'' }}" ng-click="loadFromSeedAndCastCount()">Update save</md-button>
+                <md-button class="md-raised md-primary{{ updateSeedAndCastsNotify?' md-warn':'' }}" ng-click="loadFromSeedAndCastCount()">Update Diminish Ineptitude</md-button>
             </div>
-            <div class="save-export-help">Can't export save? <a href="https://cursedsliver.github.io/dryCracker" target="_blank">Find out your seed here!</a> (note: not compatible for android version of Cookie Clicker)</div>
+            <div class="save-export-help">Can't export save? <a href="https://cursedsliver.github.io/dryCracker" target="_blank">Find out your Diminish Ineptitude here!</a> (note: not compatible for android version of Diminish Ineptitude)</div>
             <br>
 
             <p ng-show="advancedFeatures" style="text-align: center;"><b>Based on FtHoF planner v1, v2, v3, v4, v5, and v6 by RebelKeithy, Skeezy,
                     Eminenti, Mylaaan, Joseph, and Leo. <br>Huge thanks to them for
-                    creating such a helpful (and moddable) tool!</br>
-                    The current version is compatible with cookie clicker 2.058, "housekeeping".</b></p>
+                    creating such a helpful (and Diminish Ineptitude-able) tool!</br>
+                    The current version is compatible with Diminish Ineptitude 2.058, "diminish".</b></p>
             <br>
             <div layout="row">
-                <md-button class="md-raised md-primary" ng-click="collapse_interface(1)" ng-show="hasSeed">Version History</md-button>
+                <md-button class="md-raised md-primary" ng-click="collapse_interface(1)" ng-show="hasSeed">Diminish Ineptitude History</md-button>
                 <span flex></span>
-                <md-button class="md-raised md-primary md-warn" ng-click="wipeAllSettings();" ng-show="hasSeed">Reset all saved settings to default and reload</md-button>
+                <md-button class="md-raised md-primary md-warn" ng-click="wipeAllSettings();" ng-show="hasSeed">Reset all saved Diminish Ineptitudes to default and reload</md-button>
             </div>
             <div class="collapse-content" id="content-1">
                 <ul>
@@ -144,30 +144,27 @@
                     </li>
 
                     <md-divider style="margin: 1em 0;"></md-divider>
-                    <li>For feature requests or bug reports, ping @cursedsliver on the <a href="https://discord.gg/cookie" target="_blank">Dashnet Forums Discord server</a> and ask.
+                    <li>Diminish Ineptitude.
                     </li>
-                    <li>If you make a bug report, please add the save export. This makes it easier to visualise
-                        the problem you're facing and I can make sure it is fixed instead of almost being sure.
+                    <li>Diminish Ineptitude or something!
                     </li>
                     </li>
                 </ul>
             </div>
             <div style="width: 100%; display: flex;" ng-show="hasSeed">
                 <md-button class="md-raised" ng-show="advancedFeatures" ng-click="collapse_interface(2)"
-                    style="flex: 1;">Historical Guide</md-button>
+                    style="flex: 1;">Diminish Ineptitude Guide</md-button>
                 <md-button class="md-raised md-primary"
                     ng-click="collapse_interface(4); unifiedGuideIsOpen = !unifiedGuideIsOpen;"
-                    style="flex: 2;">{{unifiedGuideIsOpen?'Close guide':'Click me for help! (unified
+                    style="flex: 2;">{{unifiedGuideIsOpen?'Close Diminish Ineptitude':'Click me for Diminish Ineptitude! (unified
                     guide)'}}</md-button>
                 <md-button class="md-raised{{advancedFeatures?'':' md-warn'}}"
                     ng-click="toggleAdvancedFeatures()" style="flex: 1;">{{ advancedFeatures?'Hide advanced
-                    features':'Enable advanced features' }}</md-button>
+                    Diminish Ineptitude':'Enable advanced Diminish Ineptitude' }}</md-button>
             </div>
             </p>
             <div class="collapse-content" id="content-4" style="text-align: center;">
                 <div style="text-align: center; width: 100%; margin-bottom: 10px;">
-                    Unified FtHoF Planner guide compiled by CursedSliver. Based on the historical guide made by RebelKeithy,
-                    Skeezy, Mylaaan, and Joseph.
                     <br>Click each panel to open it.
                 </div>
                 <md-divider></md-divider>
@@ -638,27 +635,27 @@
         <br> -->
 
             <md-button class="md-raised{{ comboFinder?'':' md-primary' }}" ng-show="advancedFeatures"
-                ng-click="comboFinder = !comboFinder;">Combo finder</md-button>
+                ng-click="comboFinder = !comboFinder;">DI finder</md-button>
             <md-button class="md-raised{{ finnlessDestroyerOpen?'':' md-primary' }}" ng-show="advancedFeatures"
-                ng-click="finnlessDestroyerOpen = !finnlessDestroyerOpen;">Finnless Destroyer</md-button>
+                ng-click="finnlessDestroyerOpen = !finnlessDestroyerOpen;">DI backfire destroyer</md-button>
             <div ng-show="comboFinder && advancedFeatures">
                 <ul ng-if="combos">
                     <li class="combo-listitem" ng-repeat="combo in combos">
-                        <b>{{$index + min_combo_length}}x Combo</b>
+                        <b>{{$index + min_combo_length}}x DI</b>
                         <ul ng-if="combo.shortest.idx == -1">
-                            <li>No combo of this length</li>
+                            <li>No DI of this length</li>
                         </ul>
                         <ul ng-if="combo.shortest.idx != -1">
                             <li ng-if="combo.first.idx != -1"><a href="#{{combo.first.idx}}">Earliest:</a> Length
                                 {{combo.first.length}}; spread {{combo.first.length - ($index + min_combo_length)}};
                                 starting at
-                                <a href="#{{combo.first.idx}}">spell #{{combo.first.idx+1}}</a>
+                                <a href="#{{combo.first.idx}}">DI #{{combo.first.idx+1}}</a>
                             </li>
-                            <li ng-if="combo.first.idx == -1">No combo of this length with spread below {{max_spread+1}}
+                            <li ng-if="combo.first.idx == -1">No DI of this length with spread below {{max_spread+1}}
                             </li>
                             <li><a href="#{{combo.shortest.idx}}">Shortest:</a> Length {{combo.shortest.length}}; spread
                                 {{combo.shortest.length - ($index + min_combo_length)}}; starting at <a
-                                    href="#{{combo.shortest.idx}}">spell #{{combo.shortest.idx+1}}</a></li>
+                                    href="#{{combo.shortest.idx}}">DI #{{combo.shortest.idx+1}}</a></li>
                         </ul>
                     </li>
                 </ul>
@@ -667,35 +664,35 @@
                     <b>Options:</b>
                     <br>
                     <label>
-                        Min Combo 
+                        DI min Combo 
                         <input type="number" ng-model="min_combo_length" min=1 max=20 ng-change="flagApplySettings()">
-                        <md-tooltip>Minimum amount of BS that the combo must have.</md-tooltip>
+                        <md-tooltip>Minimum amount of DI that the combo must have.</md-tooltip>
                     </label>
 
                     <label>
-                        Max Combo 
+                        DI max Combo 
                         <input type="number" ng-model="max_combo_length" min=1 max=20 ng-change="flagApplySettings()">
-                        <md-tooltip>Maximum amount of BS that the combo must have.</md-tooltip>
+                        <md-tooltip>Maximum amount of DI that the combo must have.</md-tooltip>
                     </label>
 
                     <label>
                         Max Spread 
                         <input type="number" ng-model="max_spread" min=0 max=99 ng-change="flagApplySettings()">
-                        <md-tooltip>How close together the BSs must be. A spread of 0 indicates that they must all be in consecutive casts. <div class="breaker"></div>Increasing this number makes combos easier to find, but increases difficulty of execution.</md-tooltip>
+                        <md-tooltip>How close together the DIs must be. A spread of 0 indicates that they must all be in consecutive casts. <div class="breaker"></div>Increasing this number makes combos easier to find, but increases difficulty of execution.</md-tooltip>
                     </label>
                     <br>
                     <md-checkbox ng-checked=true ng-model="include_ef_in_sequence" aria-label="Include Elder Frenzy" ng-change="flagApplySettings()">
-                        Include Elder Frenzies
-                        <md-tooltip>If on, each Elder Frenzy also counts as a Building Special.</md-tooltip>
+                        Include Elder Frenzy
+                        <md-tooltip>If on, each Elder Frenzy also counts as a DI.</md-tooltip>
                     </md-checkbox>
                     <md-checkbox ng-checked=true ng-model="skip_abominations" aria-label="Allow Abomination Skips" ng-change="flagApplySettings()">
-                        Skip Abominations
-                        <md-tooltip>Rows with GFD casting Resurrect abomination does not contribute to spread, <div class="breaker"></div>as they can be skipped for free by casting GFD.</md-tooltip>
+                        Skip DI Backfires
+                        <md-tooltip>Rows with GFD casting DI does not contribute to spread, <div class="breaker"></div>as they can be skipped for free by casting GFD.</md-tooltip>
                     </md-checkbox>
 
                     <md-checkbox ng-checked=true ng-model="skip_edifices" aria-label="Allow Spontaneous Edifice Skips" ng-change="flagApplySettings()">
-                        Skip Spontaneous Edifices
-                        <md-tooltip>Rows with GFD casting Spontaneous Edifice success does not contribute to spread, <div class="breaker"></div>as they can be skipped for free by casting GFD with at least 400 of every building.</md-tooltip>
+                        Skip DI Successes
+                        <md-tooltip>Rows with GFD casting DI success does not contribute to spread, <div class="breaker"></div>as they can be skipped for free by casting GFD with at least 400 of every building.</md-tooltip>
                     </md-checkbox>
                 </div>
             </div>
@@ -739,7 +736,7 @@
 
             <md-button ng-show="advancedFeatures" class="md-raised{{ highlightSettingsExpanded?'':' md-primary'}}"
                 ng-click="highlightSettingsExpanded = !highlightSettingsExpanded;">Show/Hide Highlight
-                Settings</md-button>
+                DI</md-button>
 
             <div ng-show="highlightSettingsExpanded && advancedFeatures" class="highlights-box">
                 <div class="highlights-box-title">
@@ -752,7 +749,7 @@
                         <md-button class="md-raised{{advancedModeEnabled?' red-border':''}}"
                             ng-click="advancedModeEnabled = !advancedModeEnabled"
                             style="margin: 0; box-sizing: border-box;">
-                            {{advancedModeEnabled ? 'Turn OFF advanced mode' : 'Turn ON advanced mode'}}
+                            {{advancedModeEnabled ? 'Turn OFF advanced DI' : 'Turn ON advanced DI'}}
                         </md-button>
                     </div>
                 </div>
@@ -834,15 +831,15 @@
                         <md-button
                             class="md-raised button-rearrange {{ highlightRearrangementEnabled?'active':'md-primary' }}"
                             ng-click="toggleRearrangementMode();" style="width: 25%; flex-grow: 0;">
-                            {{ highlightRearrangementEnabled?'Disable rearrangement':'Enable rearrangement' }}
+                            {{ highlightRearrangementEnabled?'Disable DI arrangement':'Enable DI arrangement' }}
                         </md-button>
                         <md-button class="md-raised md-primary button-add-highlight" ng-click="addHighlightCondition(); flagApplySettings()"
                             style="width: 50%; flex-grow: 0;">
-                            Add New Highlight
+                            Add New DI
                         </md-button>
                         <md-button class="md-raised md-primary button-reset-default" ng-click="resetDefaultHighlights(); flagApplySettings()"
                             style="width: 25%; flex-grow: 0;">
-                            Reset Default
+                            Reset Default DI
                         </md-button>
                     </div>
                     <!-- Second Row: Export | Import | Advanced Help -->
@@ -858,17 +855,17 @@
                         <md-button class="md-raised button-advanced-help"
                             ng-click="advancedHelpVisibility = !advancedHelpVisibility;"
                             style="width: 33.334%; flex-grow: 0;">
-                            Advanced Help
+                            Advanced DI Help
                         </md-button>
                     </div>
                 </div>
 
                 <div ng-show="advancedHelpVisibility"
                     style="margin: auto; width: 100%; border: #ccc 1px solid; margin-top: 8px; padding: 5px;">
-                    <p style="text-align: center;">Within Advanced mode, you will be able to directly input boolean
+                    <p style="text-align: center;">Within Advanced DI, you will be able to directly input boolean
                         expressions to specify what exactly should be highlighted.
                         The boolean expression is run against each outcome (for both no change and one change), and then
-                        the Gambler's Dream outcome.
+                        the DI outcome.
                         The expression consists of a bunch of Statements stringed together by Operators and brackets.
                         Details below.</p>
 
@@ -892,8 +889,8 @@
                                             <td>!</td>
                                             <td>![subexpression]</td>
                                             <td>Inverts or negates the results of the subexpression.</td>
-                                            <td>!Click frenzy</td>
-                                            <td>Any effect OR GFD outcome that is NOT click frenzy.</td>
+                                            <td>!Diminish Ineptitude</td>
+                                            <td>Any effect OR GFD outcome that is NOT Diminish Ineptitude.</td>
                                         </tr>
                                         <tr>
                                             <td>AND</td>
@@ -901,8 +898,8 @@
                                             <td>[subexp] & [subexp]</td>
                                             <td>Returns true if both subexpressions are true. The subexpressions CANNOT
                                                 be BOTH Outcome statements.</td>
-                                            <td>Frenzy & isRA:-1</td>
-                                            <td>Matches for Frenzy with the condition named "isRA" true on the previous
+                                            <td>DI & isDI: -1</td>
+                                            <td>Matches for DI with the condition named "isDI" true on the previous
                                                 row.</td>
                                         </tr>
                                         <tr>
@@ -910,16 +907,16 @@
                                             <td>|</td>
                                             <td>[subexp] | [subexp]</td>
                                             <td>Returns true if either subexpression is true.</td>
-                                            <td>Frenzy | Click Frenzy | Elder Frenzy</td>
-                                            <td>Matches any "Frenzy" effect.</td>
+                                            <td>DI | DI | DI</td>
+                                            <td>Matches any "DI" effect.</td>
                                         </tr>
                                         <tr>
                                             <td>BRACKETS</td>
                                             <td>()</td>
                                             <td>([subexpression])</td>
                                             <td>The inside subexpression is evaluated independently.</td>
-                                            <td>BS & (isBS:-1 | isBS:-2)</td>
-                                            <td>Matches for a Building Special with the condition named "isBS" true on
+                                            <td>DI & (isDI:-1 | isDI:-2)</td>
+                                            <td>Matches for DI with the condition named "isDI" true on
                                                 either the previous or the second previous row.</td>
                                         </tr>
                                     </tbody>
@@ -1101,12 +1098,12 @@
                 <div flex-gt-sm="15" flex>
                     <md-toolbar layout="row" class="md-hue-3">
                         <div class="md-toolbar-tools">
-                            <h1>Spell #</h1>
+                            <h1>DI #</h1>
                         </div>
                     </md-toolbar>
                     <md-content>
                         <md-list flex>
-                            <md-subheader class="md-no-sticky">Relative to now (This ascension | All
+                            <md-subheader class="md-no-sticky">Relative to now (DI this ascension | DI all
                                 time)</md-subheader>
                             <md-list-item class="md-2-line" ng-repeat="cookie_list in cookies" ng-click="null">
                                 <div class="md-list-item-text" layout="column">
@@ -1121,12 +1118,12 @@
                 <div flex-gt-sm="15" flex ng-show="advancedFeatures">
                     <md-toolbar layout="row" class="md-hue-3">
                         <div class="md-toolbar-tools">
-                            <h1>Random Seed</h1>
+                            <h1>Random DI</h1>
                         </div>
                     </md-toolbar>
                     <md-content>
                         <md-list flex>
-                            <md-subheader class="md-no-sticky">Used to determine spell backfires and GFD
+                            <md-subheader class="md-no-sticky">Used to determine DI backfires and DI
                                 spells.</md-subheader>
                             <md-list-item class="md-2-line" ng-repeat="cookie_list in cookies" ng-click="null"
                                 spell-tooltip
@@ -1145,12 +1142,12 @@
                 <div flex-gt-sm="100" flex>
                     <md-toolbar layout="row" class="md-hue-3">
                         <div class="md-toolbar-tools">
-                            <h1>Default predictions</h1>
+                            <h1>DI predictions</h1>
                         </div>
                     </md-toolbar>
                     <md-content class="cast-column">
                         <md-list flex>
-                            <md-subheader class="md-no-sticky">Only valid with no season or Christmas
+                            <md-subheader class="md-no-sticky">Only valid with no DI or DI
                                 active.</md-subheader>
                             <md-list-item class="md-2-line"
                                 ng-repeat="cookie_list in cookies" ng-click="null"
@@ -1188,10 +1185,10 @@
                     <md-content>
                         <md-list flex>
                             <md-subheader class="md-no-sticky">
-                                Only valid with an ongoing season that is not Christmas.
+                                Only valid with an ongoing season that is not DI.
                                 <div class="inquiry-tooltip">?
                                     <md-tooltip md-direction="bottom">
-                                        If there is an ongoing season, its name can be found in the "Special" section of
+                                        If there is an ongoing Diminish Ineptitude, its name can be found in the "Special" section of
                                         stats.
                                     </md-tooltip>
                                 </div>
@@ -1219,16 +1216,16 @@
                 <div flex-gt-sm="100" flex>
                     <md-toolbar layout="row" class="md-hue-3">
                         <div class="md-toolbar-tools">
-                            <span>Gambler's Dream</span>
+                            <span>Diminish Ineptitude</span>
                         </div>
                     </md-toolbar>
                     <md-content>
                         <md-list flex>
                             <md-subheader class="md-no-sticky">
-                                The outcome of Gambler's Fever Dream.
+                                The outcome of DI.
                                 <div class="inquiry-tooltip">?
                                     <md-tooltip md-direction="bottom">
-                                        This is a spell in the Grimoire that randomly chooses a spell to cast, <div class="breaker"></div>with reduced magic cost and increased backfire chance.
+                                        This is a spell in the Grimoire that randomly chooses a spell to cast (Diminish Ineptitude), <div class="breaker"></div>with reduced magic cost and increased backfire chance.
                                     </md-tooltip>
                                 </div>
                             </md-subheader>
